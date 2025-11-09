@@ -1,15 +1,16 @@
 cmake_minimum_required(VERSION 3.31.6)
-project(DogsLife)
+project(NewRepo)
 
 set(CMAKE_CXX_STANDARD 20)
 
 set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -static")
 
-add_executable(NewDogsRepo main.cpp
-        
-        
+add_executable(NewRepo main.cpp
+                
 	    Cashier.cpp
         Cashier.h
+        Cash_Register.cpp
+        Cash_Register.h
         Human.cpp
         Human.h
         Interactions.cpp
@@ -27,6 +28,4 @@ add_executable(NewDogsRepo main.cpp
         Test.cpp
         Test.h
         Visitor.cpp
-        Visitor.h
-        Cash_Register.cpp
-        Cash_Register.h)
+        Visitor.h)
