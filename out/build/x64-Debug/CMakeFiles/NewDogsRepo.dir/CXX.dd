@@ -1,0 +1,25 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles\NewDogsRepo.dir\main.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Building.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Cashier.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Human.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Interactions.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Loader.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Manager.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Product_Hall.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Storage.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Store.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Test.cpp.obj: dyndep
+
+build CMakeFiles\NewDogsRepo.dir\Visitor.cpp.obj: dyndep
+

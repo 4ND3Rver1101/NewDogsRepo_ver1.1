@@ -1,0 +1,82 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/ander/source/repos/NewDogsRepo/out/build/x64-Debug",
+	"dir-cur-src" : "C:/Users/ander/source/repos/NewDogsRepo",
+	"dir-top-bld" : "C:/Users/ander/source/repos/NewDogsRepo/out/build/x64-Debug",
+	"dir-top-src" : "C:/Users/ander/source/repos/NewDogsRepo",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/ander/source/repos/NewDogsRepo/out/build/x64-Debug/CMakeFiles/NewDogsRepo.dir",
+	"sources" : 
+	{
+		"CMakeFiles/NewDogsRepo.dir/Cash_Register.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Cash_Register.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Cashier.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Cashier.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Human.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Human.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Interactions.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Interactions.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Loader.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Loader.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Manager.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Manager.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Product_Hall.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Product_Hall.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Storage.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Storage.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Store.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Store.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Test.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Test.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/Visitor.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/Visitor.cpp"
+		},
+		"CMakeFiles/NewDogsRepo.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/ander/source/repos/NewDogsRepo/main.cpp"
+		}
+	}
+}
