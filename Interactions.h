@@ -7,15 +7,6 @@
 #include "Cashier.h"
 #include "Visitor.h"
 
-class Interactions {
-public:
-    void interact(Human&, Human&);
-    void interact(Manager&, Loader&);
-    void interact(Manager&, Cashier&);
-    void interact(Loader&, Cashier&);
-    void interact(Visitor&, Cashier&);
-};
-
 void processBuy(Visitor* customer, Cash_Register* kassa) {
     auto it = customer->shoppingList.begin();
 
@@ -67,7 +58,6 @@ void processBuy(Visitor* customer, Cash_Register* kassa) {
 
     vector<Cash_Register*> kassas = { &kassa1, &kassa2, &kassa3, &kassa4 };
 
-    // Simulation loop
     bool active = true;
     while (active) {
         active = false;
